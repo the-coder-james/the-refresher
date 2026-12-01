@@ -1,0 +1,25 @@
+[package]
+name = "refresher"
+description = "CLI for ios-app-auto-refresher"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[[bin]]
+name = "refresher"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.104"
+chrono = "0.4.45"
+clap = { version = "4.6.7", features = ["derive"] }
+refresher_core = { path = "../core" }
+rpassword = "7.5.4"
+serde = { version = "1.0.229", features = ["derive"] }
+toml = "1.2.1"
+
+[dev-dependencies]
+serde_json = "1.0.154"
+tempfile = "3.27.0"

@@ -1,0 +1,11 @@
+/target/
+/dist/
+.DS_Store
+
+# Local agent/editor state (may contain machine-specific paths)
+.claude/
+.vscode/
+.idea/
+
+# Generated audits and reports
+docs/reports-audits/

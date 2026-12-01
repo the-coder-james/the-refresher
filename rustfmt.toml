@@ -1,0 +1,2 @@
+# One shared style so contributors' editors don't reformat everything.
+max_width = 140

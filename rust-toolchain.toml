@@ -1,0 +1,5 @@
+# rustup picks this toolchain inside the project. The workspace needs Rust 1.89+
+# (isideload / rootcause). A Homebrew `rustc` earlier on PATH bypasses rustup —
+# use `make`, which puts ~/.cargo/bin first.
+[toolchain]
+channel = "stable"

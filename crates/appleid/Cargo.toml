@@ -1,0 +1,19 @@
+[package]
+name = "refresher_appleid"
+description = "Apple-ID signing + install for ios-app-auto-refresher (Windows/Linux, or a Mac without Xcode)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+anyhow = "1.0.104"
+chrono = "0.4.45"
+idevice = { version = "0.1.68", default-features = false, features = ["usbmuxd", "ring"] }
+isideload = "0.5.2"
+plist = "1.10.3"
+rootcause = "0.12"
+tempfile = "3.27.0"
+tokio = { version = "1", features = ["rt-multi-thread"] }
+zip = { version = "9", default-features = false, features = ["deflate"] }
